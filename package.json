@@ -1,0 +1,19 @@
+{
+  "name": "ts-webhook-echo-worker",
+  "version": "0.1.0",
+  "description": "Zero-dependency Cloudflare Worker in TypeScript for HMAC-SHA256 webhook verification and payload inspection",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "test": "tsc -p tsconfig.test.json && node --test dist-test/hmac.test.js"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250101.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "wrangler": "^3.99.0"
+  }
+}

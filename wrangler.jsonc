@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "webhook-echo-worker",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-01-15",
+  "vars": {
+    "APP_ENV": "development"
+  }
+}
